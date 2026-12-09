@@ -1,0 +1,34 @@
+manifest: 1
+id: com.yoke.updates
+protocol: 1
+needs:
+  - storage:state
+streams:
+  - id: updates.status
+commands:
+  - id: updates.check
+queries:
+  - id: updates.status
+occurrences:
+  - id: updates.available
+  - id: updates.news
+  - id: updates.reboot
+capabilities:
+  - name: query.updates.status.answer
+    governs:
+      query: updates.status
+  - name: command.updates.check.accept
+    governs:
+      command: updates.check
+  - name: stream.updates.status.publish
+    governs:
+      stream: updates.status
+  - name: event.updates.available.report
+    governs:
+      occurrence: updates.available
+  - name: event.updates.news.report
+    governs:
+      occurrence: updates.news
+  - name: event.updates.reboot.report
+    governs:
+      occurrence: updates.reboot

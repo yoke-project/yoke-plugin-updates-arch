@@ -1,0 +1,29 @@
+[package]
+name = "updates"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "updates"
+path = "src/lib.rs"
+
+[[bin]]
+name = "updates"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "signal", "process", "fs"] }
+async-trait = "0.1"
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+ureq = "2"
+libc = "0.2"
+yoke-sdk = "=0.11.0"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util", "macros", "rt-multi-thread"] }
+
+# A Plugin is a program of its own, never a member of a workspace around it.
+[workspace]
