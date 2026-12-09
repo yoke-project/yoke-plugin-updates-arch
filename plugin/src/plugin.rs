@@ -26,7 +26,7 @@ use yoke_sdk::plugin::{Capability, Command, Declaration, Event, Object, Outcome,
 
 use crate::arch::{Kernel, News, Package, System};
 
-pub const PLUGIN: &str = "com.yoke.updates";
+pub const PLUGIN: &str = "com.yoke.updates.arch";
 pub const SCHEMA: u32 = 1;
 
 pub const STATUS: &str = "updates.status";

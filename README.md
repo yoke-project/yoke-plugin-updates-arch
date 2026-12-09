@@ -1,8 +1,12 @@
-# updates
+# updates-arch
 
 A Yoke Plugin that says what waits to be installed on Arch Linux — in the repositories and in the AUR —,
 the distribution's news, and when a reboot is wanted because the running kernel was replaced. It never
 installs anything: upgrading is the person's, in a terminal.
+
+Its id is `com.yoke.updates.arch`, but what it serves is named `updates.*`, without Arch: another Plugin
+for another distribution can serve the same questions, streams and commands, with `aur`, `helper` and
+`news` left empty, and a client reads it the same way.
 
 | | |
 | --- | --- |

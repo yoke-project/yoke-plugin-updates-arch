@@ -1,8 +1,8 @@
 plugin: 1
-id: com.yoke.updates
+id: com.yoke.updates.arch
 language: rust
 program: updates
-manifest: plugin/com.yoke.updates.yaml
+manifest: plugin/com.yoke.updates.arch.yaml
 build:
   in: plugin/
   run: cargo build --release --target "$YOKE_RUST_TARGET" && cp "target/$YOKE_RUST_TARGET/release/updates" "$YOKE_OUT/updates"

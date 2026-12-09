@@ -1,5 +1,5 @@
 manifest: 1
-id: com.yoke.updates
+id: com.yoke.updates.arch
 protocol: 1
 needs:
   - storage:state

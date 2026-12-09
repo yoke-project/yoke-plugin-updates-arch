@@ -15,4 +15,4 @@ jobs:
         working-directory: plugin
         run: |
           cargo build --release
-          target/release/updates --manifest | diff -u com.yoke.updates.yaml -
+          target/release/updates --manifest | diff -u com.yoke.updates.arch.yaml -
